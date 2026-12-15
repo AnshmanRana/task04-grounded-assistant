@@ -1,0 +1,9 @@
+C PROGRAMMING BASICS
+
+C is a general-purpose programming language. A C program commonly includes header files, a main function, statements, and a return statement.
+
+A variable is a named memory location used to store a value. For example, int age = 18; declares an integer variable named age and gives it the value 18.
+
+Common C data types include int for whole numbers, float for decimal numbers, and char for a single character.
+
+The printf function displays output on the screen. The scanf function reads input from the user. The stdio.h header provides these input and output functions.

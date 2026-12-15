@@ -1,0 +1,7 @@
+CONDITIONAL STATEMENTS IN C
+
+An if statement runs a block of code when its condition is true.
+
+An if-else statement chooses between two blocks. The if block runs when the condition is true; otherwise, the else block runs.
+
+Example: if (age >= 18) { printf("Adult"); } else { printf("Minor"); }

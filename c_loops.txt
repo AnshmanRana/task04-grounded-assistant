@@ -1,0 +1,7 @@
+LOOPS IN C
+
+A for loop repeats a block of code when the number of repetitions is known. It contains initialization, a condition, and an update expression.
+
+A while loop repeats as long as its condition remains true. The condition is checked before each repetition.
+
+A loop can become infinite if its condition never becomes false. Make sure the loop condition can eventually become false.
